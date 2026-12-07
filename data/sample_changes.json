@@ -1,0 +1,16 @@
+{
+  "_note": "Synthetic data generated for this portfolio project. No real systems, people or organizations.",
+  "blackouts": [
+    { "name": "Holiday freeze", "start": "2026-12-20T00:00:00Z", "end": "2027-01-03T00:00:00Z" }
+  ],
+  "changes": [
+    { "number": "CHG9000101", "ci": "demo-app-01", "type": "normal", "start": "2026-12-22T02:00:00Z", "end": "2026-12-22T04:00:00Z",
+      "answers": { "business_impact": 1, "user_count": 1, "backout_complexity": 0, "tested_in_lower_env": 0, "change_window_outside_hours": 0, "prior_failures_on_ci": 0 } },
+    { "number": "CHG9000102", "ci": "demo-db-02", "type": "normal", "start": "2026-11-10T02:00:00Z", "end": "2026-11-10T05:00:00Z",
+      "answers": { "business_impact": 3, "user_count": 2, "backout_complexity": 2, "tested_in_lower_env": 1, "change_window_outside_hours": 0, "prior_failures_on_ci": 1 } },
+    { "number": "CHG9000103", "ci": "demo-db-02", "type": "emergency", "start": "2026-11-10T04:00:00Z", "end": "2026-11-10T06:00:00Z",
+      "answers": { "business_impact": 1, "user_count": 1, "backout_complexity": 1, "tested_in_lower_env": 1, "change_window_outside_hours": 0, "prior_failures_on_ci": 0 } },
+    { "number": "CHG9000104", "ci": "demo-web-03", "type": "standard", "start": "2026-11-12T02:00:00Z", "end": "2026-11-12T03:00:00Z",
+      "answers": { "business_impact": 0, "user_count": 1, "backout_complexity": 0, "tested_in_lower_env": 0, "change_window_outside_hours": 1, "prior_failures_on_ci": 0 } }
+  ]
+}
