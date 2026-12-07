@@ -1,0 +1,14 @@
+{
+  "name": "sn-change-risk-engine",
+  "version": "1.0.0",
+  "description": "ServiceNow change risk scoring, CI conflict detection and blackout-window checks as a testable Script Include.",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/*.js && for f in servicenow/*.js; do node -e \"new Function(require('fs').readFileSync('$f','utf8'))\" || exit 1; done"
+  }
+}
