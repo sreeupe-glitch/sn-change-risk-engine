@@ -1,0 +1,16 @@
+{
+  "weights": {
+    "business_impact": 3,
+    "user_count": 2,
+    "backout_complexity": 2,
+    "tested_in_lower_env": 2,
+    "change_window_outside_hours": 1,
+    "prior_failures_on_ci": 2
+  },
+  "thresholds": {
+    "moderate": 35,
+    "high": 60,
+    "very_high": 80
+  },
+  "emergencyFloor": "high"
+}
